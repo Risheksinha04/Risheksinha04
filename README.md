@@ -1,4 +1,4 @@
-# Hi 👋, I'm Rishek  
+# Hi 👋, I'm Hrishik  
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Java;Python;Spring+Boot;HTML+%26+CSS;JavaScript;SQL)](https://git.io/typing-svg)
 
